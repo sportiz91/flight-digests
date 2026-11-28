@@ -1,14 +1,6 @@
 {
   "runs": [
     {
-      "date": "2026-11-13",
-      "min_by_origin": {
-        "BCN": 1005,
-        "MAD": 875,
-        "LIS": 1175
-      }
-    },
-    {
       "date": "2026-11-14",
       "min_by_origin": {
         "BCN": 965,
@@ -234,6 +226,14 @@
       "min_by_origin": {
         "MAD": 1219,
         "LIS": 1097
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "min_by_origin": {
+        "BCN": 1213,
+        "MAD": 892,
+        "LIS": 1403
       }
     }
   ]
