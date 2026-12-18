@@ -3,14 +3,6 @@
     {
       "date": "2026-11-27",
       "min_by_origin": {
-        "BCN": 996,
-        "MAD": 882,
-        "LIS": 1097
-      }
-    },
-    {
-      "date": "2026-11-27",
-      "min_by_origin": {
         "BCN": 972,
         "MAD": 937,
         "LIS": 1051
@@ -215,6 +207,10 @@
       "min_by_origin": {
         "MAD": 1041
       }
+    },
+    {
+      "date": "2026-12-18",
+      "min_by_origin": {}
     }
   ]
 }
