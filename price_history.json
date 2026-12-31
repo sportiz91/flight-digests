@@ -5,10 +5,6 @@
       "min_by_origin": {}
     },
     {
-      "date": "2026-12-16",
-      "min_by_origin": {}
-    },
-    {
       "date": "2026-12-17",
       "min_by_origin": {}
     },
@@ -130,6 +126,10 @@
     },
     {
       "date": "2026-12-30",
+      "min_by_origin": {}
+    },
+    {
+      "date": "2026-12-31",
       "min_by_origin": {}
     }
   ]
