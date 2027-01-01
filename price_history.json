@@ -2,10 +2,6 @@
   "runs": [
     {
       "date": "2026-12-17",
-      "min_by_origin": {}
-    },
-    {
-      "date": "2026-12-17",
       "min_by_origin": {
         "MAD": 1041
       }
@@ -130,6 +126,10 @@
     },
     {
       "date": "2026-12-31",
+      "min_by_origin": {}
+    },
+    {
+      "date": "2027-01-01",
       "min_by_origin": {}
     }
   ]
